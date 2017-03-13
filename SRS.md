@@ -194,7 +194,7 @@
 </ul>
 3.2.	Детальные требования<br>
 3.2.1.	Диаграмма последовательностей.<br>
-![diag_posl](https://camo.githubusercontent.com/42c58d9a2f80f8a86d2c2144536ed45aa982ba57/68747470733a2f2f70702e766b2e6d652f633833373233342f763833373233343330342f32343737612f325873715957523551664d2e6a7067)<br>
+![diag_posl](https://camo.githubusercontent.com/b50a1cfeb894b064b469e2fce3d11bead4c44fd5/687474703a2f2f696d676465706f2e636f6d2f69642f31303339393631302e6a7067)<br>
 3.2.2.	Диаграмма развертывания.<br>
 ![diag_rathv](https://camo.githubusercontent.com/7ea283231387755e96f4507e2d56b1dcb4e8b642/687474703a2f2f696d676465706f2e636f6d2f69642f31303339393630382e6a7067)<br>
 <br>
