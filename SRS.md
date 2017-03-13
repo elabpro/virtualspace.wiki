@@ -196,7 +196,7 @@
 3.2.1.	Диаграмма последовательностей.<br>
 ![diag_posl](https://camo.githubusercontent.com/42c58d9a2f80f8a86d2c2144536ed45aa982ba57/68747470733a2f2f70702e766b2e6d652f633833373233342f763833373233343330342f32343737612f325873715957523551664d2e6a7067)<br>
 3.2.2.	Диаграмма развертывания.<br>
-![diag_rathv](https://camo.githubusercontent.com/16d6bb14462dbaeecc366476622a91bc683f871e/68747470733a2f2f70702e766b2e6d652f633633383532332f763633383532333330342f31393862372f574d4e71697531745f66552e6a7067)<br>
+![diag_rathv](https://github.com/irgups/virtualspace/wiki/)<br>
 <br>
 3.3.Требования к производительности.<br>
 <ul>
